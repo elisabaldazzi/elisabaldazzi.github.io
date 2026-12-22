@@ -12,8 +12,6 @@ pagetitle: "Elisa Baldazzi"
 
 [Ph.D. Candidate in Economics, University of Bologna]{.hero-role}
 
-**I am on the 2026/27 Economics job market.**
-
 I am a Ph.D. candidate in Economics at the [University of Bologna](https://www.unibo.it/en/homepage), supervised by [Pietro Biroli](https://sites.google.com/site/pietrobiroli/) and [Marina Della Giusta](https://mardelgiu.com/), and a Research Assistant at the University of Trento. In 2025–26 I was a visiting Ph.D. student at the [London School of Economics](https://www.lse.ac.uk/), hosted by [Almudena Sevilla](https://www.lse.ac.uk/people/almudena-sevilla).
 
 My research is in the **economics of education**, **gender economics** and **applied microeconomics**. My job market paper, [*"Be Prepared" for School: Scouting and School Outcomes in England*](research.qmd#job-market-paper), studies how access to a local Scout or Girlguiding group affects school absence, behaviour and attainment.
@@ -34,6 +32,6 @@ My research is in the **economics of education**, **gender economics** and **app
 [Coming to one of these? Come say hi, I'd love to catch up!]{.news-intro}
 
 ::: {.news}
-- [[Dec]{.nd-m} [2026]{.nd-y}]{.news-date} [[19th UniTO-CCA Ph.D. Workshop in Economics](https://www.workshopecon.carloalberto.org/)]{.news-title} [Presenting · Turin, Italy · Dec 14–15]{.news-meta}
 - [[Jan]{.nd-m} [2027]{.nd-y}]{.news-date} [[CSWEP session, AEA/ASSA Annual Meeting](https://www.aeaweb.org/about-aea/committees/cswep/news-and-events/annual-meeting)]{.news-title} [Presenting · Washington, DC]{.news-meta}
+- [[Jan]{.nd-m} [2027]{.nd-y}]{.news-date} [[5th Italian Workshop on the Health Economics of Risky Health Behavior (HERB)](https://eventi.unibo.it/workshop-herb)]{.news-title} [Attending · Bologna, Italy · Jan 21–22]{.news-meta}
 :::
