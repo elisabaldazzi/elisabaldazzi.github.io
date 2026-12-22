@@ -13,7 +13,7 @@ title: "Talks"
 ### 2026
 
 ::: {.talks}
-- [19th UniTO-CCA Ph.D. Workshop in Economics](https://www.workshopecon.carloalberto.org/), Collegio Carlo Alberto, Turin, Italy [December]{.talk-date} [scheduled]{.talk-tag}
+- [19th UniTO-CCA Ph.D. Workshop in Economics](https://www.workshopecon.carloalberto.org/), Collegio Carlo Alberto, Turin, Italy [December]{.talk-date}
 - 41st AIEL Conference, Rome, Italy
 - [XXXIV Meeting of the Economics of Education Association (AEDE)](https://2026.economicsofeducation.com/en/), Logroño, Spain [July]{.talk-date} [Scouting]{.talk-tag}
 - [International Workshop on Applied Economics of Education (IWAEE)](https://iwaee.org/new/), Catanzaro, Italy (poster) [June]{.talk-date} [Scouting]{.talk-tag}
